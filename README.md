@@ -36,7 +36,7 @@ Companions: [carbon-ads-agent](https://github.com/Synter-Media-AI/carbon-ads-age
 
 ### Amp / Cursor / VS Code (Copilot)
 
-1. **Get a free API key** at [syntermedia.ai/developer](https://syntermedia.ai/developer)
+1. **Get a free API key** at [synterai.com/developer](https://synterai.com/developer)
 2. **Set the key:**
    ```bash
    export SYNTER_API_KEY=syn_your_key_here
@@ -65,7 +65,7 @@ Copy `claude_desktop_config.json` to your Claude config directory and replace th
 | **Performance** | "Pull EthicalAds clicks, CTR, and docs-referred signups" |
 | **Delivery QA** | "Validate my EthicalAds campaign structure for delivery issues" |
 
-Talks to **hosted Synter MCP** (`@synterai/mcp-server` / https://mcp.syntermedia.ai). Connect accounts at [syntermedia.ai/credentials](https://syntermedia.ai/credentials). Not a first-party EthicalAds API client.
+Talks to **hosted Synter MCP** (`@synterai/mcp-server` / https://mcp.synterai.com). Connect accounts at [synterai.com/credentials](https://synterai.com/credentials). Not a first-party EthicalAds API client.
 
 ---
 
@@ -113,4 +113,4 @@ No. That is the product. Plan campaigns as contextual / privacy-first, not remar
 
 MIT — see [LICENSE](LICENSE) for details.
 
-Built by [Synter](https://syntermedia.ai) · [Get API Key](https://syntermedia.ai/developer) · [Documentation](https://syntermedia.ai/docs)
+Built by [Synter](https://synterai.com) · [Get API Key](https://synterai.com/developer) · [Documentation](https://synterai.com/docs)
